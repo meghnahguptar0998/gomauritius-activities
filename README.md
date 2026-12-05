@@ -1,30 +1,32 @@
 # GoMauritius Activities
 
-A mobile-friendly first MVP for a Mauritius activity directory inspired by the supplied ActivityAdvisor blueprint.
+A static, mobile-friendly discovery directory MVP for Mauritius activities.
 
-## Run locally
+## Website
 
-Open `index.html` in a browser, or serve the folder:
+GitHub Pages URL: https://meghnahguptar0998.github.io/gomauritius-activities/
 
-```bash
-python3 -m http.server 8080
-```
+## Edit the site
 
-Then visit `http://localhost:8080`.
+Edit `index.html` in GitHub or locally and commit changes to `main`. GitHub Pages republishes the site after a commit.
 
-## GitHub Pages
+## What this MVP does
 
-Repository settings:
+- Lets visitors search/filter a curated set of public activity-provider websites.
+- Links visitors to providers' own websites/directories for current contact and booking information.
+- Provides official Mauritius Tourism Authority and government licensing links and a safety checklist.
+- Clearly labels listings as research leads, not verified or partnered providers.
 
-1. Open **Settings → Pages**.
-2. Set **Source** to **Deploy from a branch**.
-3. Select **main** and `/ (root)`.
-4. Save.
+## Important limitations
 
-The demo will be available at:
+This static GitHub Pages site does not provide accounts, a provider/admin dashboard, booking checkout, secure booking storage, payment handling, licence verification, or commission tracking. External provider links do not automatically generate commission. To take bookings and earn commission, first agree on terms with each provider and implement a secure booking/referral system with transparent disclosures. Never publish BRNs, licences, prices, reviews or safety claims unless independently checked and authorized.
 
-`https://meghnahguptar0998.github.io/gomauritius-activities/`
+## Local preview
 
-## Demo content
+Open `index.html` in a browser or run `python3 -m http.server 8080` in this directory and visit `http://localhost:8080`.
 
-The listings are demonstration data and must not be published as verified providers until their BRN, licence, price, WhatsApp number and photos are confirmed.
+## Sources and image
+
+The page links to public operator/organization sites, the PADI centre directory, and Mauritius Tourism Authority/government pages. Public website presence is not proof of current Mauritius business registration, current local licensing, insurance or safety performance. Recheck before listing or recommending.
+
+The hero image is served by Unsplash; category imagery is also remote Unsplash image content. A live internet connection is needed to load these images and web fonts.
