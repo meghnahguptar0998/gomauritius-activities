@@ -1,32 +1,33 @@
-# GoMauritius Activities
+# GoMauritius Activities & Local Food
 
-A static, mobile-friendly discovery directory MVP for Mauritius activities.
+A static discovery-directory MVP for experiences, restaurants and food tours across Mauritius.
 
 ## Website
 
-GitHub Pages URL: https://meghnahguptar0998.github.io/gomauritius-activities/
+https://meghnahguptar0998.github.io/gomauritius-activities/
 
-## Edit the site
+## Current features
 
-Edit `index.html` in GitHub or locally and commit changes to `main`. GitHub Pages republishes the site after a commit.
+- Search and filter activity and food research leads by region and category.
+- Direct links to provider websites, recognized directories, restaurant listings and map searches.
+- A starter shortlist across north, south, east, west and Chamarel/southwest.
+- Official Tourism Authority references and safety/permission guidance.
+- Self-guided itinerary concepts focused on existing public or ticketed sites, not trespass or unverified secret locations.
 
-## What this MVP does
+## Important verification and access notes
 
-- Lets visitors search/filter a curated set of public activity-provider websites.
-- Links visitors to providers' own websites/directories for current contact and booking information.
-- Provides official Mauritius Tourism Authority and government licensing links and a safety checklist.
-- Clearly labels listings as research leads, not verified or partnered providers.
+Listings are research leads, not endorsements, partners or confirmed safe/licensed providers. A listing or certification claim online is not proof of current Mauritius business registration, applicable licence, insurance, access permission, availability or safety performance. Verify these details directly before recommending or booking. Restaurant listings can close or move; check opening hours and menus.
 
-## Important limitations
+Do not guide paying visitors or sell guided tours until you have confirmed applicable Tourism Authority requirements, landowner/site-manager permission, insurance, safety procedures and any activity-specific credentials. Do not enter private property, protected areas, waterfalls or off-trail locations without authorization. Check weather and official trail/site status before outings.
 
-This static GitHub Pages site does not provide accounts, a provider/admin dashboard, booking checkout, secure booking storage, payment handling, licence verification, or commission tracking. External provider links do not automatically generate commission. To take bookings and earn commission, first agree on terms with each provider and implement a secure booking/referral system with transparent disclosures. Never publish BRNs, licences, prices, reviews or safety claims unless independently checked and authorized.
+## Business model status
 
-## Local preview
+The future concept may earn a disclosed commission from partner bookings. This static site links externally; it does not take payment, confirm bookings or track/collect commission. Establish written provider agreements and implement secure booking/referral tracking before making commission claims.
 
-Open `index.html` in a browser or run `python3 -m http.server 8080` in this directory and visit `http://localhost:8080`.
+## Edit and preview
 
-## Sources and image
+Edit `index.html` in the repository or locally. GitHub Pages republishes changes committed to `main`. For a local preview, open the file in a browser or run `python3 -m http.server 8080` and visit `http://localhost:8080`.
 
-The page links to public operator/organization sites, the PADI centre directory, and Mauritius Tourism Authority/government pages. Public website presence is not proof of current Mauritius business registration, current local licensing, insurance or safety performance. Recheck before listing or recommending.
+## Sources and image dependencies
 
-The hero image is served by Unsplash; category imagery is also remote Unsplash image content. A live internet connection is needed to load these images and web fonts.
+Directory links point to provider/organization sites, PADI, Tripadvisor, Google Maps searches, the Mauritius Tourism Authority, government National Parks pages and Taste Buddies. Recheck live pages and accuracy regularly. Hero and card photography and Google Fonts load from third parties and need internet access.
