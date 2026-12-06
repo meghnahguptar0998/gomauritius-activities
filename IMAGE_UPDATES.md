@@ -1,0 +1,1 @@
+Wikimedia Commons Mauritius category-image manifest was applied in a follow-up change.
